@@ -1,5 +1,6 @@
 <head>
-    <title>className Example</title>
+<h2>Task 1</h2>
+
     <style>
         .red { color: red; }
         .blue { color: blue; }
@@ -12,6 +13,8 @@
       <p class="parag">This is the second paragraph.</p>
       <p class="parag">This is the third paragraph.</p>
     </div>
+    <p>        </p>
+    <p>        </p>
     
     <button onClick="changeColor('red')">Make Red</button>
     <button onClick="changeColor('blue')">Make Blue</button>
@@ -24,3 +27,166 @@
           }
       </script>
   </body>
+
+
+
+  <head>
+    <h2>Task 2</h2>
+
+    <title>Toggle Theme</title>
+    <style>
+        .light-theme {
+            background-color: white;
+            color: black;
+        }
+        .dark-theme {
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body class="light-theme" id="example">
+    <p>This is a sample paragraph.</p>
+    <button onClick="toggleTheme()">Toggle Theme</button>
+    <script>
+        function toggleTheme() {
+          const element = document.getElementById('example');
+            element.classList.toggle('dark-theme');
+        }
+    </script>
+</body>
+
+
+<head>
+    <h2>Task 4</h2>
+    <title>Task 4</title>
+    <style>
+     .box {
+    width:200px;
+    height:100px;
+    background-color:lightblue;
+     }
+    .hidden {
+    display:none;
+    }
+    </style>
+</head>
+<body>
+    <div id="task4">
+    <p>This is a task 4.</p>
+    </div>
+    <button onClick="Hidden()">Toggle Theme</button>
+    <p>        </p>
+    <p>        </p>
+    <script>
+        function Hidden() {
+          const element = document.querySelector('#task4');
+            element.classList.toggle("hidden");
+        }
+    </script>
+</body>
+
+
+
+
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <title>Tab Switcher</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      text-align: center;
+      padding: 50px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    .tabs {
+      display: inline-flex;
+      gap: 10px;
+    }
+
+    .tab-btn {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background-color: #ddd;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      font-size: 16px;
+    }
+
+    .tab-btn:hover {
+      background-color: #bbb;
+    }
+
+    .tab-btn.active {
+      background-color: #3498db;
+      color: white;
+      font-weight: bold;
+    }
+
+    #display {
+      margin-top: 30px;
+      padding: 20px;
+      background-color: white;
+      border: 2px solid #3498db;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      min-height: 60px;
+      max-width: 500px;
+      margin-inline: auto;
+    }
+  </style>
+</head>
+<body>
+    <h2>Task 5</h2>
+
+  <h2>בחר כרטיסייה:</h2>
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showTab(0)">טאב 1</button>
+    <button class="tab-btn" onclick="showTab(1)">טאב 2</button>
+    <button class="tab-btn" onclick="showTab(2)">טאב 3</button>
+  </div>
+
+  <div id="display"></div>
+
+  <script>
+    const tabTexts = [
+    "ברוך הבא",
+    "מידע נוסף",
+    "צור קשר"
+    ];
+
+    function showTab(index){
+    const display = document.getElementById("display");
+    display.textContent = tabTexts[index];
+    }
+  </script>
+
+
+
+<h2>Task 6</h2>
+
+<style>
+.active{
+  background-color:red;
+  color:white;
+}
+</style>
+<ul>
+  <p class="item" onclick="toggleObject(this)">1</p>
+  <p class="item" onclick="toggleObject(this)">2</p>
+  <p class="item" onclick="toggleObject(this)">3</p>
+  <p class="item" onclick="toggleObject(this)">4</p>
+</ul>
+<script>
+function toggleObject(element){
+  element.classList.toggle("active");
+}
+</script>
+</body>
